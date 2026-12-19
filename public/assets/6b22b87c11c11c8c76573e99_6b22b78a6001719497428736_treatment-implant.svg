@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 180"><g transform="translate(55 0) scale(.45)"><defs>
+  <radialGradient id="t2b" cx="38%" cy="28%" r="80%"><stop offset="0" stop-color="#ffffff"/><stop offset=".45" stop-color="#eef4f9"/><stop offset=".8" stop-color="#b9cddd"/><stop offset="1" stop-color="#8aa4ba"/></radialGradient>
+  <linearGradient id="t2r" x1="0" x2="1"><stop offset="0" stop-color="#2ee6e6" stop-opacity="0"/><stop offset=".7" stop-color="#2ee6e6" stop-opacity=".2"/><stop offset="1" stop-color="#2ee6e6"/></linearGradient>
+  <linearGradient id="t2h" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".95"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  <clipPath id="t2c"><path d="M40 30 C60 5 85 20 100 26 C115 20 140 5 160 30 C182 58 176 100 166 126 C140 136 60 136 34 126 C24 100 18 58 40 30Z"/></clipPath></defs>
+  <path d="M40 30 C60 5 85 20 100 26 C115 20 140 5 160 30 C182 58 176 100 166 126 C140 136 60 136 34 126 C24 100 18 58 40 30Z" fill="url(#t2b)" />
+  <g clip-path="url(#t2c)">
+   <path d="M20 128 C70 146 130 146 182 128 L182 270 L20 270Z" fill="#6d8aa3" opacity=".22"/>
+   <path d="M30 120 C70 132 130 132 172 120" stroke="#fff" stroke-opacity=".5" stroke-width="2" fill="none"/>
+   <ellipse cx="72" cy="66" rx="20" ry="40" fill="url(#t2h)" transform="rotate(-18 72 66)"/>
+   <ellipse cx="126" cy="44" rx="16" ry="7" fill="#fff" opacity=".8" transform="rotate(12 126 44)"/>
+   <path d="M100 26 C98 50 96 70 100 96" stroke="#9bb3c7" stroke-opacity=".35" stroke-width="3" fill="none"/>
+  </g>
+  <path d="M40 30 C60 5 85 20 100 26 C115 20 140 5 160 30 C182 58 176 100 166 126 C140 136 60 136 34 126 C24 100 18 58 40 30Z" fill="none" stroke="url(#t2r)" stroke-width="3.5"/>
+  </g>
+  <defs><linearGradient id="imp" x1="0" x2="1"><stop offset="0" stop-color="#6b7b8c"/><stop offset=".45" stop-color="#e9eef3"/><stop offset="1" stop-color="#5f6f80"/></linearGradient></defs>
+  <rect x="88" y="66" width="24" height="14" rx="3" fill="url(#imp)"/>
+  <path d="M84 84 L116 80 L116 88 L84 92Z" fill="url(#imp)"/><path d="M84.6 96 L115.4 92 L115.4 100 L84.6 104Z" fill="url(#imp)"/><path d="M85.2 108 L114.8 104 L114.8 112 L85.2 116Z" fill="url(#imp)"/><path d="M85.8 120 L114.2 116 L114.2 124 L85.8 128Z" fill="url(#imp)"/><path d="M86.4 132 L113.6 128 L113.6 136 L86.4 140Z" fill="url(#imp)"/><path d="M87 144 L113 140 L113 148 L87 152Z" fill="url(#imp)"/><path d="M87.6 156 L112.4 152 L112.4 160 L87.6 164Z" fill="url(#imp)"/>
+  <path d="M92 168 L100 178 L108 168Z" fill="#6b7b8c"/></svg>

@@ -1,0 +1,175 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+html {
+  scroll-behavior: smooth;
+}
+details[open] .accordion_panel {
+  height: auto;
+}
+details[open] .is-vertical {
+  display: none;
+}
+summary {
+  list-style: none;
+}
+.smile_after {
+  left: var(--split, 50%);
+}
+.smile_after-img {
+  left: calc(-1 * var(--split, 50%));
+}
+.smile_handle {
+  left: var(--split, 50%);
+}
+.radio-pill:has(:checked),
+.day-tile:has(:checked) {
+  background: #c5f8ff;
+  color: #061629;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .hero_tooth {
+    animation: float 5s ease-in-out infinite alternate;
+  }
+  @keyframes float {
+    to {
+      translate: 0 -10px;
+    }
+  }
+}
+
+.page-wrapper {
+  cursor: auto;
+}
+.page-wrapper
+  :is(a, button, summary, label, input[type="submit"], input[type="radio"]) {
+  cursor: pointer;
+}
+.navbar_inner {
+  justify-content: space-between;
+}
+.navbar_inner nav a {
+  text-decoration: none;
+  font-size: 15px;
+}
+@media (max-width: 480px) {
+  .navbar_inner {
+    gap: 6px;
+    padding-inline: 12px;
+  }
+  .navbar_inner .button {
+    display: flex;
+    font-size: 12px;
+    padding: 9px;
+  }
+  .navbar_logo-tag {
+    display: none;
+  }
+}
+
+.consult-tab {
+  position: fixed;
+  z-index: 80;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  writing-mode: vertical-rl;
+  background: #2ee6e6;
+  color: #041324;
+  padding: 18px 12px;
+  border: 0;
+  border-radius: 18px 0 0 18px;
+  font-size: 15px;
+  font-weight: 700;
+  box-shadow: 0 6px 30px #00899450;
+  cursor: pointer;
+  transition: padding 0.2s;
+}
+.consult-tab:hover {
+  padding-right: 18px;
+}
+html:has(.consult-panel[open]) {
+  overflow: hidden;
+}
+.consult-panel {
+  position: fixed;
+  inset: 0 0 0 auto;
+  margin: 0;
+  width: min(100%, 470px);
+  height: 100dvh;
+  max-height: none;
+  max-width: none;
+  padding: 0;
+  border: 0;
+  background:
+    radial-gradient(ellipse at top right, #114856, transparent 52%),
+    linear-gradient(150deg, #040b16, #071d39);
+  color: white;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  color-scheme: dark;
+}
+.consult-panel::backdrop {
+  background: #020a18aa;
+  backdrop-filter: blur(5px);
+}
+.consult-panel label {
+  display: grid;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  margin: 0;
+}
+.consult-panel :is(input:not([type="hidden"]), select) {
+  width: 100%;
+  min-width: 0;
+  background: #ffffff0d;
+  color: white;
+  border: 1px solid #ffffff38;
+  border-radius: 14px;
+  padding: 13px 14px;
+  font-size: 16px;
+  font-weight: 400;
+}
+.consult-panel option {
+  background: #071d39;
+}
+.consult-panel input::placeholder {
+  color: #99aec5;
+}
+.consult-panel :focus-visible {
+  outline: 2px solid #2ee6e6;
+  outline-offset: 2px;
+}
+.consult-close {
+  background: #ffffff12;
+  border: 1px solid #ffffff40;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  color: white;
+  font-size: 26px;
+}
+.consult-panel button {
+  cursor: pointer;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .consult-panel[open] {
+    animation: consult-in 0.32s ease-out;
+  }
+  @keyframes consult-in {
+    from {
+      transform: translateX(100%);
+    }
+  }
+}
+@media (max-width: 640px) {
+  .consult-tab {
+    top: 74%;
+    padding: 12px 7px;
+    font-size: 13px;
+  }
+}

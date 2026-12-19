@@ -1,0 +1,1 @@
+{"name":"halo-dental","private":true,"scripts":{"dev":"next dev","build":"next build","start":"next start"},"dependencies":{"@fontsource/manrope":"^5.3.2","@fontsource/playfair-display":"^5.3.1","next":"15.5.31","react":"19","react-dom":"19"},"devDependencies":{"autoprefixer":"10","playwright-core":"1.66.1","postcss":"8","prettier":"3","tailwindcss":"3"}}

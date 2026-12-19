@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 170"><defs><linearGradient id="sh" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7af4ff"/><stop offset="1" stop-color="#2563eb"/></linearGradient></defs>
+  <g transform="translate(34 20) scale(.5)"><defs>
+  <radialGradient id="t4b" cx="38%" cy="28%" r="80%"><stop offset="0" stop-color="#ffffff"/><stop offset=".45" stop-color="#eef4f9"/><stop offset=".8" stop-color="#b9cddd"/><stop offset="1" stop-color="#8aa4ba"/></radialGradient>
+  <linearGradient id="t4r" x1="0" x2="1"><stop offset="0" stop-color="#7af4ff" stop-opacity="0"/><stop offset=".7" stop-color="#7af4ff" stop-opacity=".2"/><stop offset="1" stop-color="#7af4ff"/></linearGradient>
+  <linearGradient id="t4h" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".95"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  <clipPath id="t4c"><path d="M40 30 C60 5 85 20 100 26 C115 20 140 5 160 30 C182 58 176 100 166 126 C158 150 156 178 150 214 C146 242 128 250 122 226 C117 204 112 178 100 178 C88 178 83 204 78 226 C72 250 54 242 50 214 C44 178 42 150 34 126 C24 100 18 58 40 30Z"/></clipPath></defs>
+  <path d="M40 30 C60 5 85 20 100 26 C115 20 140 5 160 30 C182 58 176 100 166 126 C158 150 156 178 150 214 C146 242 128 250 122 226 C117 204 112 178 100 178 C88 178 83 204 78 226 C72 250 54 242 50 214 C44 178 42 150 34 126 C24 100 18 58 40 30Z" fill="url(#t4b)" />
+  <g clip-path="url(#t4c)">
+   <path d="M20 128 C70 146 130 146 182 128 L182 270 L20 270Z" fill="#6d8aa3" opacity=".22"/>
+   <path d="M30 120 C70 132 130 132 172 120" stroke="#fff" stroke-opacity=".5" stroke-width="2" fill="none"/>
+   <ellipse cx="72" cy="66" rx="20" ry="40" fill="url(#t4h)" transform="rotate(-18 72 66)"/>
+   <ellipse cx="126" cy="44" rx="16" ry="7" fill="#fff" opacity=".8" transform="rotate(12 126 44)"/>
+   <path d="M100 26 C98 50 96 70 100 96" stroke="#9bb3c7" stroke-opacity=".35" stroke-width="3" fill="none"/>
+  </g>
+  <path d="M40 30 C60 5 85 20 100 26 C115 20 140 5 160 30 C182 58 176 100 166 126 C158 150 156 178 150 214 C146 242 128 250 122 226 C117 204 112 178 100 178 C88 178 83 204 78 226 C72 250 54 242 50 214 C44 178 42 150 34 126 C24 100 18 58 40 30Z" fill="none" stroke="url(#t4r)" stroke-width="3.5"/>
+  </g>
+  <path d="M128 52 L168 66 L168 98 C168 122 150 138 128 146 C106 138 88 122 88 98 L88 66Z" fill="url(#sh)" opacity=".92"/>
+  <path d="M120 98 L128 106 L120 98 M128 82 L128 116 M111 99 L145 99" stroke="#fff" stroke-width="7" stroke-linecap="round"/></svg>
